@@ -1,5 +1,3 @@
-<img width="1282" height="912" alt="EX 1 2 EDM" src="https://github.com/user-attachments/assets/16397ea5-1ac5-4709-96d4-ad1ac279d4f0" />
-<img width="1282" height="912" alt="EX 1 2 EDM" src="https://github.com/user-attachments/assets/7fae417f-b635-43e7-b1a8-8e2574e6db39" />
 # Ex.No.-1.2-Design and Draft the given 2D Sketches in modelling software.
 
 ## AIM
