@@ -1,3 +1,5 @@
+<img width="1282" height="912" alt="EX 1 2 EDM" src="https://github.com/user-attachments/assets/16397ea5-1ac5-4709-96d4-ad1ac279d4f0" />
+<img width="1282" height="912" alt="EX 1 2 EDM" src="https://github.com/user-attachments/assets/7fae417f-b635-43e7-b1a8-8e2574e6db39" />
 # Ex.No.-1.2-Design and Draft the given 2D Sketches in modelling software.
 
 ## AIM
@@ -36,7 +38,8 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
- 
+ <img width="1282" height="912" alt="EX 1 2 EDM" src="https://github.com/user-attachments/assets/ec843adb-58fc-4df2-a0a0-40fb10e1a92e" />
+
  
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
